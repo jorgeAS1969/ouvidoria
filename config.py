@@ -7,5 +7,5 @@ import os
 
 HOST = os.getenv("OUVIDORIA_HOST", "localhost")
 USUARIO = os.getenv("OUVIDORIA_USUARIO", "root")
-SENHA = os.getenv("OUVIDORIA_SENHA", "72423103")
+SENHA = os.getenv("OUVIDORIA_SENHA", "")
 BANCO = os.getenv("OUVIDORIA_BANCO", "ouvidoria")
